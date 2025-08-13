@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pangkalan Service SMK 2 Takeran</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <div class="background-decoration"></div>
+    
+    <div class="welcome-container">
+        <h1>Welcome to Pangkalan Service SMK 2 TAKERAN</h1>
+        <button onclick="showRegistration()">Registrasi</button>
+    </div>
+
+    <div class="form-container" id="registrationForm" style="display:none;">
+        <h2>Registrasi Nomor</h2>
+        <input type="text" placeholder="Masukkan Nomor Induk" id="userNumber">
+        <br>
+        <button onclick="showMenu()">Lanjut</button>
+    </div>
+
+    <div class="menu-container" id="menu" style="display:none;">
+        <h2>Menu Utama</h2>
+        <ul>
+            <li onclick="alert('Belum tersedia')">📄 Riwayat Servis</li>
+            <li onclick="alert('Belum tersedia')">🔍 Pengeluaran Bulan Ini</li>
+            <li onclick="alert('Belum tersedia')">👨‍🎓 Data Pelanggan</li>
+            <li onclick="location.reload()">🚪 Keluar</li>
+        </ul>
+    </div>
+</body>
+  </html>
+  
